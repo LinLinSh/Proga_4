@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\\u041B\u0430\u0431\u044B\\lab_8\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4E12C5FC-DF9E-4FD8-AC92-3B186BEAA6B2}|lab_8\\lab_8.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\\u043B\u0430\u0431\u044B\\lab_8\\lab_8\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E12C5FC-DF9E-4FD8-AC92-3B186BEAA6B2}|lab_8\\lab_8.csproj|solutionrelative:lab_8\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E12C5FC-DF9E-4FD8-AC92-3B186BEAA6B2}|lab_8\\lab_8.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\desktop\\\u043B\u0430\u0431\u044B\\lab_8\\lab_8\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4E12C5FC-DF9E-4FD8-AC92-3B186BEAA6B2}|lab_8\\lab_8.csproj|solutionrelative:lab_8\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\\u041B\u0430\u0431\u044B\\lab_8\\lab_8\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "lab_8\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\\u041B\u0430\u0431\u044B\\lab_8\\lab_8\\MainWindow.xaml.cs",
+              "RelativeToolTip": "lab_8\\MainWindow.xaml.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwB0AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T12:22:47.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\\u041B\u0430\u0431\u044B\\lab_8\\lab_8\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "lab_8\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Desktop\\\u041B\u0430\u0431\u044B\\lab_8\\lab_8\\MainWindow.xaml",
+              "RelativeToolTip": "lab_8\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-05T12:22:51.125Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+﻿<Window x:Name="Main_Win" x:Class="Lab_2_proga.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Lab_2_proga"
+        mc:Ignorable="d"
+        Title="Шачнева Полина лаб 2" Height="450" Width="800" MouseLeftButtonDown="Main_Win_MouseLeftButtonDown" MouseRightButtonDown="Main_Win_MouseRightButtonDown">
+    <Grid>
+        <Label x:Name="Grid" Content="0" FontSize="48" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+        <Label x:Name="Label2" Content="Второй лейбл" FontSize="32" Foreground="Blue" Margin="540,185,0,180" HorizontalAlignment="Left" Width="250" />
+        <Label x:Name="Label3" Content="Третий лейбл" FontSize="32" Foreground="Green" Margin="24,185,0,180" HorizontalAlignment="Left" RenderTransformOrigin="0.499,0.533" />
+        <Label x:Name="Label4" Content="Четвертый лейбл" FontSize="32" Foreground="Purple" Margin="0,354,0,10" HorizontalAlignment="Center" Width="280" />
+    </Grid>
+</Window>
